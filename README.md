@@ -3,4 +3,4 @@ Calculator coded in C.
 ------------------------------------
 A basic calculator in very early stages. 
 Requires GCC or Make to compile the source code.
-Currently only addition and subtraction, more coming soon!
+Currently only supports addition, subtraction and multiplication. More coming soon!
