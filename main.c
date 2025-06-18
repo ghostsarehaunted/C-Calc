@@ -9,6 +9,7 @@ int main(void)
     printf("1 - Addition\n");
     printf("2 - Subtraction\n");
     printf("3 - Multiplication\n");
+    printf("4 - Division\n");
     printf("Select 1 or 2:\n");
     scanf("%d", &select_operation);
 
@@ -63,6 +64,22 @@ int main(void)
         int mult_total = multnum1 * multnum2;
 
         printf("Your total is: %d\n", mult_total);
+    }
+    // Division
+    else if (select_operation == 4) {
+        printf("You chose division\n");
+
+        int divnum1;
+        printf("Enter an integer: \n");
+        scanf("%d", &divnum1);
+
+        int divnum2;
+        printf("Enter another integer: \n");
+        scanf("%d", &divnum2);
+
+        int div_total = divnum1 / divnum2;
+
+        printf("Your total is: %d\n", div_total);
     }
     // invalid selections
     else {
